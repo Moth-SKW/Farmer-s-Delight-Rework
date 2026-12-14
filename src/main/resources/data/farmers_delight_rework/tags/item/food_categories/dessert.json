@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "#c:foods/cake", "required": false},
+    {"id": "#c:foods/pie", "required": false},
+    {"id": "#c:foods/cookie", "required": false},
+    {"id": "#c:foods/sweets", "required": false},
+    {"id": "#c:foods/dessert", "required": false}
+  ]
+}

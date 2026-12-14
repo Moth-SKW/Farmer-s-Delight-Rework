@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "#c:foods/bread", "required": false},
+    {"id": "#c:foods/dough", "required": false},
+    {"id": "#c:foods/pasta", "required": false},
+    {"id": "#c:foods/rice", "required": false},
+    {"id": "#c:foods/rice_pasta", "required": false},
+    {"id": "#c:foods/noodles", "required": false},
+    {"id": "#c:foods/tortilla", "required": false}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "package": "moth.farmersdelightrework.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ConsumableMixin",
+    "FDItemListingMixin",
+    "FarmersDelightModItemsMixin",
+    "FoodEffectTooltipMixin",
+    "ItemStackUseDurationMixin",
+    "LivingEntityDamageMixin",
+    "PlayerCanEatMixin",
+    "KitchenProjectilesCompatibilityMixin",
+    "SpanishDelightComfortCompatibilityMixin",
+    "SpanishDelightKnifeCompatibilityMixin",
+    "SugarRushAirMobilityMixin"
+  ],
+  "client": [
+    "CheckedRandomAccessor",
+    "InGameHudHeartWiggleMixin",
+    "InGameHudRandomAccessor"
+  ],
+  "injectors": {"defaultRequire": 0}
+}

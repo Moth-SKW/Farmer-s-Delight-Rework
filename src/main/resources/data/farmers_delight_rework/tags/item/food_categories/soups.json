@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "#c:foods/soup", "required": false},
+    {"id": "#c:foods/stew", "required": false},
+    {"id": "#c:foods/broth", "required": false}
+  ]
+}

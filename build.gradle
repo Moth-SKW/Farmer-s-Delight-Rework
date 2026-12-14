@@ -1,0 +1,182 @@
+plugins {
+    id 'fabric-loom' version '1.20.0-alpha.31'
+    id 'maven-publish'
+}
+
+group = project.property('maven_group')
+version = project.property('mod_version')
+
+def minecraftVersion = project.property('minecraft_version')
+def yarnMappings = project.property('yarn_mappings')
+def loaderVersion = project.property('loader_version')
+def fabricVersion = project.property('fabric_version')
+def butterflyApiVersion = project.property('butterfly_api_version')
+def butterflyApiMinVersion = project.property('butterfly_api_min_version')
+def farmersDelightVersion = project.property('farmers_delight_version')
+def farmersDelightMinVersion = project.property('farmers_delight_min_version')
+def enableCompatDevMods = providers.gradleProperty('compatDevelopment')
+        .map { it.toBoolean() }
+        .orElse(true)
+
+base {
+    archivesName = project.property('archives_base_name')
+}
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.fabricmc.net/' }
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = 'Modrinth'
+                url = 'https://api.modrinth.com/maven'
+            }
+        }
+        filter { includeGroup 'maven.modrinth' }
+    }
+    maven {
+        name = 'CurseMaven'
+        url = 'https://www.cursemaven.com'
+        content { includeGroup 'curse.maven' }
+    }
+    maven {
+        name = 'Nucleoid'
+        url = 'https://maven.nucleoid.xyz'
+        content {
+            includeGroup 'eu.pb4'
+            includeGroup 'xyz.nucleoid'
+        }
+    }
+    maven {
+        name = 'Quilt'
+        url = 'https://maven.quiltmc.org/repository/release'
+        content { includeGroup 'org.quiltmc.parsers' }
+    }
+    maven {
+        name = "Cassian's Maven"
+        url = 'https://maven.cassian.cc/'
+        content { includeGroup 'folk.sisby' }
+    }
+    maven {
+        name = 'JitPack'
+        url = 'https://jitpack.io'
+        content { includeGroupByRegex 'com\\.github\\.Chocohead' }
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraftVersion}"
+    mappings "net.fabricmc:yarn:${yarnMappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${loaderVersion}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${fabricVersion}"
+    modImplementation "maven.modrinth:oqeAjL2h:${butterflyApiVersion}"
+    modImplementation("maven.modrinth:7vxePowz:${farmersDelightVersion}") {
+        exclude(group: 'net.fabricmc')
+    }
+
+    if (enableCompatDevMods.get()) {
+        [
+                'maven.modrinth:cO2CvXug:oOlR5ny2',
+                'maven.modrinth:6oyMM4yX:Gs8yqEvq',
+                'maven.modrinth:7sC7Bn8p:FQl21y7Y',
+                'maven.modrinth:kYIaHHfw:dnsQ12lD',
+                'maven.modrinth:iY124w4e:Ikr3oVMW',
+                'maven.modrinth:WMnDGXW8:cihFocvV',
+                'maven.modrinth:EgugIDm8:CdodrxH1',
+                'maven.modrinth:ohNO6lps:uXrWPsCu',
+                'maven.modrinth:Eg1DyRej:ypah16tt',
+                'maven.modrinth:XaDC71GB:pLbQKCOo',
+                'maven.modrinth:1eAoo2KR:pHWDw3Vc',
+                'maven.modrinth:btCrWvHr:3cYKvu3m',
+                'maven.modrinth:lxIYCOcB:NIva5WdM',
+                'maven.modrinth:7Wz1FfTK:hGZ13xGe',
+                'maven.modrinth:awWvXlb2:oq72QEUD',
+                'maven.modrinth:znHQQtuU:SO4Cat6L',
+                'maven.modrinth:uIOfYdnw:FmENxu9Y',
+                'maven.modrinth:Ct11Kuii:Z44ERsfL',
+                'maven.modrinth:ceMWRYd7:S9VJ7fQi',
+                'maven.modrinth:9s6osm5g:H5PKdRcX',
+                'maven.modrinth:foa4fGIH:rodFprNy',
+                'maven.modrinth:E2LV3K2B:bezxk4Lh',
+                'maven.modrinth:PYjpoAys:5CPUeaC4',
+                'maven.modrinth:pyljrXOa:6hfN09RO',
+                'maven.modrinth:akw8BJFr:maCl27Q2',
+                'maven.modrinth:jK2xMxSG:3JuqJYU1',
+                'maven.modrinth:5Ngo9jUy:HsOhDE2A',
+                'maven.modrinth:PjhcLzfq:FWUn0q9n',
+                'maven.modrinth:BYmvNgRP:JCEmM7PN',
+                'maven.modrinth:k4B832GB:vSJKKCor'
+        ].each { coordinate -> modRuntimeOnly(coordinate) }
+
+        modRuntimeOnly 'com.github.Chocohead:Fabric-ASM:2.3'
+        modRuntimeOnly 'eu.pb4:polymer-core:0.15.2+1.21.11'
+        modRuntimeOnly 'eu.pb4:polymer-resource-pack:0.15.2+1.21.11'
+        modRuntimeOnly 'eu.pb4:polymer-resource-pack-extras:0.15.2+1.21.11'
+        modRuntimeOnly 'eu.pb4:polymer-virtual-entity:0.15.2+1.21.11'
+        modRuntimeOnly 'maven.modrinth:codAaoxh:OeTayxh3'
+        modRuntimeOnly 'eu.pb4:factorytools:0.8.2+1.21.10'
+        modRuntimeOnly 'eu.pb4:sgui:1.11.0+1.21.9'
+        runtimeOnly 'org.quiltmc.parsers:gson:0.3.1'
+        runtimeOnly 'com.electronwill.night-config:core:3.8.1'
+        runtimeOnly 'com.electronwill.night-config:toml:3.8.1'
+        runtimeOnly 'folk.sisby:kaleido-config:0.3.3+1.3.2'
+        modRuntimeOnly 'curse.maven:christmas-delight-1134366:9846397'
+        modRuntimeOnly 'curse.maven:hearty-delight-1847765:10094361'
+        modRuntimeOnly files(fileTree(dir: 'compat/mods', include: '*.jar'))
+    }
+}
+
+loom {
+    runs {
+        compatClient {
+            client()
+            setConfigName("Farmer's Delight Rework Compat Client")
+            ideConfigGenerated(true)
+            runDir('run/compat')
+        }
+    }
+}
+
+java {
+    toolchain { languageVersion = JavaLanguageVersion.of(21) }
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.compilerArgs.addAll(['-Xlint:deprecation'])
+}
+
+processResources {
+    inputs.property 'version', project.version
+    inputs.property 'minecraft_version', minecraftVersion
+    inputs.property 'loader_version', loaderVersion
+    inputs.property 'fabric_version', fabricVersion
+    inputs.property 'butterfly_api_min_version', butterflyApiMinVersion
+    inputs.property 'farmers_delight_min_version', farmersDelightMinVersion
+
+    filesMatching('fabric.mod.json') {
+        expand(
+                version: project.version,
+                minecraft_version: minecraftVersion,
+                loader_version: loaderVersion,
+                fabric_version: fabricVersion,
+                butterfly_api_min_version: butterflyApiMinVersion,
+                farmers_delight_min_version: farmersDelightMinVersion
+        )
+    }
+}
+
+jar {
+    from('LICENSE') { rename { "${it}_${base.archivesName.get()}" } }
+}
+
+publishing {
+    publications {
+        mavenJava(MavenPublication) {
+            artifactId = project.property('archives_base_name')
+            from components.java
+        }
+    }
+    repositories { mavenLocal() }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "farmers_delight_rework",
+  "version": "${version}",
+  "name": "Farmer's Delight Rework",
+  "description": "Food Mod's Farmer's Delight gameplay changes, without new items.",
+  "authors": ["Moth"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["moth.farmersdelightrework.FarmersDelightRework"],
+    "client": ["moth.farmersdelightrework.FarmersDelightReworkClient"]
+  },
+  "mixins": ["farmers_delight_rework.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "java": ">=21",
+    "minecraft": "~${minecraft_version}",
+    "fabric-api": ">=${fabric_version}",
+    "butterfly_api": ">=${butterfly_api_min_version}",
+    "farmersdelight": ">=${farmers_delight_min_version}"
+  }
+}

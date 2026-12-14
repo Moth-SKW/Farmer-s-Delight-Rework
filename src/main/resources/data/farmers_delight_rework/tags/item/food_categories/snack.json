@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "#c:foods/snack", "required": false},
+    {"id": "#c:foods/chips", "required": false},
+    {"id": "#c:foods/jerky", "required": false}
+  ]
+}
