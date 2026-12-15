@@ -1,21 +1,300 @@
-MIT License
+# Butterfly Source License
+Version 1.0 (BSL-1.0)
 
-Copyright (c) 2026 Moth
+Copyright (c) 2026 Moth_SKW
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+All rights reserved except as expressly granted under this license.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+## 1. Scope and Definitions
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+The Butterfly Source License governs Minecraft modifications ("mods") and datapacks expressly distributed under its terms.
+
+**Project:** The original software, source code, assets, resources, documentation, and other materials distributed under this license.
+
+**Copyright Holder:** The individual or entity holding the applicable copyright in the Project or its respective components.
+
+**Source Materials:** The copyright-protected programming, assets, resources, documentation, and other original materials belonging to the Project.
+
+**Independent Project:** A separately developed project that may incorporate permitted portions of the Source Materials without constituting a Restricted Derivative Project.
+
+**Restricted Derivative Project:** A project that incorporates, modifies, or adapts protected Source Materials in a manner described in Section 4.
+
+**Add-on:** A separately distributed project that extends, integrates with, or customizes the Project without constituting a Restricted Derivative Project.
+
+These definitions establish the scope of permissions under this license and do not replace definitions established by applicable copyright law.
+
+## 2. General Permissions
+
+Subject to the terms of this license, permission is granted, free of charge, to:
+
+- Download, install, execute, and use the Project.
+- Access, study, and reference the Source Materials.
+- Modify the Project for private use.
+- Reuse individual portions of the Source Materials in Independent Projects.
+- Develop and distribute permitted Add-ons.
+- Include official releases of the Project in modpacks.
+- Develop and distribute resource packs.
+- Submit contributions and improvements to the Project.
+
+Commercial activities are permitted only where consistent with this license, applicable law, and applicable Minecraft policies.
+
+All rights not expressly granted remain reserved.
+
+## 3. Independent Reuse
+
+Individual portions of the Source Materials may be copied, modified, and incorporated into Independent Projects, provided that:
+
+1. The reuse does not constitute a Restricted Derivative Project under Section 4.
+2. Reused creative assets comply with Section 5.
+3. Attribution is provided in accordance with Section 6.
+4. Applicable third-party licenses are respected.
+
+Permitted reuse may include individual classes, methods, algorithms, utility systems, rendering implementations, models, textures, sounds, and other individual components.
+
+Permission to reuse individual components does not authorize the reconstruction or adaptation of the Project as a whole.
+
+Independent Projects are not required to adopt this license for their independently created materials and are not subject to mandatory revenue sharing.
+
+Nothing in this license restricts independently developed projects merely because they implement similar ideas, concepts, mechanics, systems, or functionality without relying on protected Source Materials.
+
+## 4. Restricted Derivative Projects
+
+Prior written authorization is required before publicly distributing a project that uses protected Source Materials to:
+
+- Port the Project to another Minecraft version, mod loader, platform, or environment.
+- Continue, maintain, or update the Project as a separately distributed replacement.
+- Distribute a modified, expanded, reduced, or repackaged version of the Project.
+- Reconstruct the Project or a substantial portion of its protected implementation under a different name or identity.
+- Reproduce a substantial portion of the Project's protected implementation to provide substantially equivalent functionality as a standalone alternative or competing reproduction.
+- Restore the Project's functionality in an otherwise unsupported environment through an external modification, patch, wrapper, or compatibility layer that effectively constitutes a port.
+
+These restrictions apply regardless of whether the resulting project:
+
+- Requires the original Project as a dependency.
+- Distributes its own compiled version of the Project.
+- Modifies the Project at runtime.
+- Uses Mixins, patches, bytecode transformations, scripts, wrappers, or similar mechanisms.
+- Is described as an Add-on, compatibility patch, resource pack, or modpack.
+
+Changing a project's name, packaging, visual identity, or internal organization does not independently establish that it is an Independent Project.
+
+The use of individual components to implement unrelated functionality or independently developed features does not, by itself, constitute a Restricted Derivative Project.
+
+This section applies only to activities for which authorization is required under applicable law or the permissions granted by this license.
+
+## 5. Creative Asset Reuse
+
+Creative assets originating from the Project, including textures, models, animations, sounds, artwork, and graphical interfaces, must be modified before being incorporated into another publicly distributed Independent Project.
+
+Modified assets must be readily distinguishable from their original counterparts through identifiable changes to their visual composition, geometry, animation, sound, or other creative characteristics.
+
+The following changes are not sufficient on their own:
+
+- Changes to file names, file formats, resolution, compression, or metadata.
+- Uniform changes to hue, saturation, brightness, opacity, or contrast.
+- Mirroring, rotating, resizing, or cropping an asset.
+- Minor changes to isolated pixels, model elements, or other incidental details.
+- Changes to sound volume, playback speed, pitch, or duration without substantial creative alteration.
+
+The resulting asset must contain identifiable creative modifications beyond these superficial alterations.
+
+This section does not apply to:
+
+- Private modifications.
+- Unmodified official releases distributed within permitted modpacks.
+- Resource packs permitted under Section 7.
+- Restricted Derivative Projects expressly authorized under Section 9, unless their authorization specifies otherwise.
+
+## 6. Attribution
+
+Any publicly distributed project incorporating protected Source Materials under this license must provide attribution containing:
+
+1. The name of the original author or authors.
+2. The name of the original Project.
+3. A direct URL to the original Project's official distribution page or source repository.
+4. A reference to the Butterfly Source License, Version 1.0.
+
+Attribution must appear in at least one publicly accessible location associated with the resulting project, such as its distribution page, source repository, public documentation, or credits page.
+
+Where Source Materials are redistributed, applicable copyright and license notices must also be preserved within the distributed materials or accompanying documentation.
+
+Attribution is required regardless of the quantity of protected Source Materials reused, whether those materials have been modified, or whether the resulting project generates revenue.
+
+For modpacks containing unmodified official releases, attribution through the modpack's dependency listing, manifest, or equivalent project metadata is sufficient.
+
+Attribution alone does not authorize activities otherwise restricted under this license.
+
+## 7. Modpacks and Resource Packs
+
+The creation, distribution, and lawful monetization of modpacks containing official, unmodified releases of the Project are permitted without prior authorization or mandatory revenue sharing.
+
+Modpacks may include configurations, scripts, balance adjustments, compatibility integrations, and other customizations intended to alter or integrate the Project within the modpack.
+
+Resource packs may incorporate, modify, and redistribute the Project's creative assets for visual or auditory customization of the Project, including:
+
+- Retextures.
+- Alternative models.
+- Sound replacements.
+- Interface modifications.
+- Visual compatibility adjustments.
+- Other presentation-related modifications.
+
+Resource packs intended to customize the Project are exempt from the asset differentiation requirements of Section 5. Attribution requirements remain applicable.
+
+Resource packs that reuse Source Materials for purposes unrelated to customizing the Project remain subject to Sections 3, 5, and 6.
+
+Modpacks and resource packs are not required to adopt this license and are not subject to mandatory revenue sharing.
+
+These permissions do not authorize the distribution of Restricted Derivative Projects through modpacks, resource packs, or associated files.
+
+Applicable platform distribution requirements must be respected.
+
+## 8. Add-ons and Compatibility Integrations
+
+Independent Add-ons may be developed, distributed, and lawfully monetized without prior authorization or mandatory revenue sharing.
+
+Permitted Add-ons include projects that:
+
+- Introduce additional items, blocks, entities, mechanics, or other content.
+- Integrate the Project with other independently developed projects.
+- Provide balance adjustments, configuration options, or supplementary functionality.
+- Resolve interoperability issues within an environment officially supported by the Project.
+
+An Add-on does not become a Restricted Derivative Project merely because it modifies or extends existing behavior.
+
+However, an Add-on that satisfies the definition of a Restricted Derivative Project under Section 4 requires prior written authorization.
+
+Independent Add-ons are not required to adopt this license solely because they interact with, extend, or depend upon the Project.
+
+## 9. Authorization of Restricted Derivative Projects
+
+Public distribution of a Restricted Derivative Project requires express written authorization from the applicable Copyright Holder or Copyright Holders.
+
+Discussion, notification, attribution, or the absence of a response does not constitute authorization.
+
+Before publication, the parties must establish a written agreement identifying:
+
+- The authorized developer or developers.
+- The nature and permitted scope of the Restricted Derivative Project.
+- The permitted distribution arrangements.
+- Applicable revenue-sharing arrangements.
+- Any additional conditions or exceptions.
+
+Authorized Restricted Derivative Projects must be distributed under the Butterfly Source License, Version 1.0.
+
+Authorized developers may retain the Project's original assets without modification where those assets fall within the scope of their authorization.
+
+The original Copyright Holder retains ownership of the original Source Materials. Derivative developers retain ownership of their independently created contributions, subject to the licensing obligations established by this section.
+
+Authorization is limited to the specified developer, project, and scope and is not transferable or sublicensable without written consent.
+
+## 10. Downstream Rights
+
+Recipients of an authorized Restricted Derivative Project may exercise the general permissions granted by this license, including independent reuse of individual components.
+
+Such recipients do not automatically receive the authorization granted to the derivative developer under Section 9.
+
+The distribution of an authorized Restricted Derivative Project does not grant permission to create further Restricted Derivative Projects incorporating the original Source Materials.
+
+Further Restricted Derivative Projects require authorization from all applicable Copyright Holders whose protected materials are being used in a restricted manner.
+
+Existing copyright notices, attribution requirements, and license restrictions must be preserved.
+
+## 11. Revenue Sharing
+
+Unless otherwise expressly agreed upon in writing, authorization of a Restricted Derivative Project is subject to a minimum revenue share of 50% payable collectively to the original Copyright Holder or Copyright Holders.
+
+Revenue sharing applies to monetary proceeds and redeemable platform rewards directly attributable to the authorized Restricted Derivative Project, including:
+
+- Advertising revenue.
+- Creator rewards and platform monetization programs.
+- Project-specific donations.
+- Project-specific sponsorships.
+- Other lawfully permitted financial compensation attributable to the project.
+
+Shared revenue shall be calculated after mandatory platform and payment-processing fees directly associated with the revenue, but before discretionary operating expenses, development expenses, and personal income taxes.
+
+Where a distribution platform supports automatic revenue allocation, the agreed allocation must be configured before monetization begins and maintained throughout the authorization period.
+
+Where automatic allocation is unavailable, the parties must establish written payment and reporting arrangements before monetization begins.
+
+The derivative developer must maintain accurate records of attributable revenue and provide reasonable supporting documentation upon request in accordance with the written agreement.
+
+Agreed revenue allocations may not be reduced, removed, redirected, or otherwise circumvented without prior written consent.
+
+Independent Projects, permitted Add-ons, modpacks, and resource packs are not subject to mandatory revenue sharing.
+
+Nothing in this section authorizes a method of monetization prohibited by applicable law, platform policies, or Minecraft's applicable terms.
+
+## 12. Distribution and Representation
+
+Independent redistribution of the Project outside the permissions expressly granted by this license requires prior written authorization.
+
+No person may:
+
+- Misrepresent the authorship or ownership of the Project.
+- Claim official endorsement or affiliation without authorization.
+- Represent an unauthorized derivative as an official release.
+- Remove or falsify applicable copyright or attribution notices.
+
+Permission to distribute the Project does not grant ownership of or unrestricted rights to its name, branding, or trademarks.
+
+## 13. Minecraft and Third-Party Compliance
+
+All permissions granted under this license remain subject to applicable law and third-party rights.
+
+Activities involving Minecraft must comply with the applicable Minecraft End User License Agreement, Minecraft Usage Guidelines, and other applicable terms established by Mojang or Microsoft.
+
+This license does not grant rights to Minecraft's proprietary code, assets, branding, or other intellectual property belonging to third parties.
+
+Third-party materials included in the Project remain subject to their respective licenses.
+
+Nothing in this license supersedes rights independently granted by applicable law or valid permissions previously obtained under another license.
+
+## 14. Termination and Reinstatement
+
+Permissions granted under this license automatically terminate upon violation of its terms.
+
+For a first-time, unintentional violation that is capable of correction, permissions shall automatically be reinstated if the violation is fully corrected within 14 calendar days of discovery or written notification, whichever occurs first.
+
+Automatic reinstatement does not apply to:
+
+- Knowing or deliberate violations.
+- Repeated violations.
+- Unauthorized publication of Restricted Derivative Projects.
+- Deliberate removal or circumvention of agreed revenue-sharing arrangements.
+- Fraudulent representation of authorship or authorization.
+
+In such circumstances, reinstatement requires express written authorization from the applicable Copyright Holder.
+
+Termination does not extinguish outstanding payment obligations or other liabilities arising before termination.
+
+Termination of one recipient's permissions does not automatically terminate the permissions of downstream recipients who remain independently compliant with this license.
+
+## 15. Governing Law and Severability
+
+To the extent permitted by applicable law, this license shall be governed by the laws of the State of Alaska and applicable federal laws of the United States.
+
+Nothing in this section excludes mandatory legal protections applicable in another jurisdiction.
+
+If any provision of this license is determined to be invalid, unlawful, or unenforceable, that provision shall be limited or severed to the extent necessary, and the remaining provisions shall continue in effect.
+
+## 16. Disclaimer of Warranty
+
+THE PROJECT AND ITS SOURCE MATERIALS ARE PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, COMPATIBILITY, AND NON-INFRINGEMENT.
+
+THE ENTIRE RISK ARISING FROM THE USE, MODIFICATION, OR DISTRIBUTION OF THE PROJECT RESTS WITH THE RECIPIENT.
+
+## 17. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES ARISING FROM THE USE, MODIFICATION, DISTRIBUTION, OR INABILITY TO USE THE PROJECT.
+
+THIS LIMITATION INCLUDES, WITHOUT LIMITATION, LOSS OF DATA, WORLD CORRUPTION, SERVER INTERRUPTION, LOSS OF PROFITS, SOFTWARE FAILURE, AND OTHER DAMAGES ARISING IN CONNECTION WITH THE PROJECT, REGARDLESS OF THE LEGAL THEORY ASSERTED.
+
+NOTHING IN THIS LICENSE EXCLUDES LIABILITY THAT CANNOT LAWFULLY BE EXCLUDED.
+
+## 18. Additional Permissions
+
+Additional permissions or exceptions may be granted by the applicable Copyright Holder through a separate written agreement.
+
+Except where expressly modified by such an agreement, the remaining terms of this license continue to apply.

@@ -5,7 +5,7 @@
   "name": "Farmer's Delight Rework",
   "description": "Food Mod's Farmer's Delight gameplay changes, without new items.",
   "authors": ["Moth"],
-  "license": "MIT",
+  "license": "BSL-1.0",
   "environment": "*",
   "entrypoints": {
     "main": ["moth.farmersdelightrework.FarmersDelightRework"],
